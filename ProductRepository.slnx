@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProductRepository.App/ProductRepository.App.csproj" />
+  <Project Path="ProductRepository.Core/ProductRepository.Core.csproj" />
+</Solution>
